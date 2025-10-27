@@ -114,6 +114,18 @@ class LinkedList {
 
         return string;
     }
+
+    removeAt(index) {
+        if (this.head) {
+            let current = this.head;
+
+            for (let i = 0; i < index - 1; i++) {
+                current = current.nextNode;
+            }
+            
+            current.nextNode = current.nextNode.nextNode;
+        }
+    }
 }
 
 class Node {
